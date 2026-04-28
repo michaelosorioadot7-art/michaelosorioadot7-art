@@ -1,16 +1,28 @@
-## Hi there 👋
+# Michael Osorio Tobar– Técnico ASIR
 
-<!--
-**michaelosorioadot7-art/michaelosorioadot7-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Sobre mí
+Soy estudiante de Administración de Sistemas Informáticos en Red (ASIR), con interés en el mundo de los sistemas, redes y la ciberseguridad.  
+Me gusta aprender nuevas tecnologías y mejorar mis habilidades técnicas cada día.
 
-Here are some ideas to get you started:
+## Habilidades
+- Sistemas Linux
+- Redes (TCP/IP, configuración básica)
+- Virtualización (VirtualBox, VMware)
+- Seguridad básica
+- Administración de sistemas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Proyectos realizados
+- Instalación y configuración de un servidor web con Apache
+- Configuración de red local en entorno virtual
+- Creación de máquinas virtuales con Linux
+- Script básico en Bash:
+
+```bash
+#!/bin/bash
+echo "Hola, este es mi primer script"
+Objetivo profesional
+
+Mi objetivo es trabajar como administrador de sistemas en una empresa tecnológica, donde pueda seguir aprendiendo y especializarme en ciberseguridad o cloud computing.
+
+Contacto
+Email: michaelosorio@email.com
